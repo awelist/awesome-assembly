@@ -1,20 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this template, please cite it using the metadata below."
-title: "Awesome Lists Template"
-abstract: "A reusable template repository for creating high-quality Awesome Lists, including standardized structure, contribution guidelines, licensing, formatting conventions, and best practices for long-term maintainability."
+title: "Awesome Assembly"
+message: "If you reference this curated list, please cite it as below."
+type: dataset
 authors:
-  - family-names: "Himpfen"
-    given-names: "Brandon"
-license: "CC0-1.0"
-repository-code: "https://github.com/brandonhimpfen/awesome-lists-template"
-keywords:
-  - awesome list
-  - template
-  - open source
-  - curation
-  - markdown
-  - GitHub
-  - documentation
-  - developer resources
-  - community
-  - knowledge management
+  - family-names: Himpfen
+    given-names: Brandon
+repository-code: "https://github.com/awelist/awesome-assembly"
+url: "https://github.com/awelist/awesome-assembly"
+license: CC0-1.0
+version: "2.2.1"
+date-released: "2026-12-28"
