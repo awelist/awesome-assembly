@@ -1,29 +1,27 @@
-# Awesome Assembly [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Assembly
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Assemblers & Compilers](#assemblers-compilers)
+- [Disassemblers & Reverse Engineering](#disassemblers-reverse-engineering)
+- [Debuggers & Emulators](#debuggers-emulators)
+- [Architectures & Instruction Sets](#architectures-instruction-sets)
+  - [x86 & x86-64](#x86-x86-64)
+  - [ARM & AArch64](#arm-aarch64)
+  - [RISC-V](#risc-v)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for Assembly language, assemblers, disassemblers, reverse engineering frameworks, instruction set architectures (ISAs), and bare-metal systems programming.
 
 Assembly language represents machine code instructions in human-readable mnemonic form. Providing direct hardware manipulation, fine-grained register management, and predictable memory timing, assembly powers bootloaders, operating system kernels, device drivers, embedded firmware, high-performance computing (HPC) primitives, and reverse engineering toolchains across x86-64, ARM, RISC-V, and legacy architectures. This list is intended for systems software engineers, reverse engineers, security researchers, compiler developers, and embedded firmware architects.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Assemblers & Compilers](#assemblers--compilers)
-- [Disassemblers & Reverse Engineering](#disassemblers--reverse-engineering)
-- [Debuggers & Emulators](#debuggers--emulators)
-- [Architectures & Instruction Sets](#architectures--instruction-sets)
-  - [x86 & x86-64](#x86--x86-64)
-  - [ARM & AArch64](#arm--aarch64)
-  - [RISC-V](#risc-v)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Assemblers & Compilers
 
@@ -87,4 +85,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
